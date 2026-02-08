@@ -1,0 +1,2038 @@
+<head>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script type="text/javascript">
+  (function(){
+      emailjs.init("template_t0kf88q"); // Replace with your EmailJS User ID
+  })();
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restoring HOPE Foundation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<style>
+/* =================== GLOBAL RESET =================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-width: 320px;
+    max-width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    font-family: "Times New Roman", serif;
+}
+
+/* =================== BRAND LOGO & HEADER =================== */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo-wrap {
+    position: relative;
+    width: clamp(40px, 8vw, 120px);
+    height: clamp(40px, 8vw, 120px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-core {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: contain;
+    background: #0b0f14;
+    border: 3px solid orange;
+    z-index: 3;
+    box-shadow:
+        0 0 12px rgba(255,165,0,0.6),
+        0 0 25px rgba(255,165,0,0.4);
+    animation: logoFloat 4s ease-in-out infinite;
+}
+
+.logo-aura {
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,165,0,0.7);
+    box-shadow:
+        0 0 18px rgba(255,165,0,0.8),
+        0 0 40px rgba(255,165,0,0.6);
+    animation: auraPulse 2.8s infinite ease-in-out;
+}
+
+.logo-aura.delay {
+    inset: -11px;
+    opacity: 0.4;
+    animation-delay: 1.4s;
+}
+
+.site-name {
+    font-size: clamp(14px, 2vw, 36px);
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #ffffff;
+    position: relative;
+}
+
+.site-name::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,165,0,0.6), transparent);
+    animation: textShine 6s infinite;
+}
+
+/* =================== ANIMATIONS =================== */
+@keyframes auraPulse {
+    0% { transform: scale(1); opacity: 0.6; }
+    50% { transform: scale(1.12); opacity: 1; }
+    100% { transform: scale(1); opacity: 0.6; }
+}
+
+@keyframes logoFloat {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+
+@keyframes textShine {
+    0% { left: -120%; }
+    40% { left: 120%; }
+    100% { left: 120%; }
+}
+
+/* =================== HERO, CEO, GALLERY =================== */
+.hero, #ceo-founder, #gallery, section, footer {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+.hero h2, .hero p, .hero span {
+    font-size: clamp(16px, 5vw, 48px);
+    word-wrap: break-word;
+}
+
+.ceo-container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: justify;
+    line-height: 1.9;
+    font-size: clamp(14px, 2vw, 20px);
+}
+
+.ceo-image {
+    display: block;
+    margin: 0 auto 30px auto;
+    width: clamp(180px, 20vw, 240px);
+    height: clamp(180px, 20vw, 240px);
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid orange;
+    box-shadow: 0 0 25px rgba(255,165,0,0.6);
+}
+
+.support-btn {
+    display: block;
+    width: auto;
+    max-width: 90%;
+    margin: 40px auto 0 auto;
+    padding: clamp(10px, 2vw, 16px);
+    background: orange;
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: clamp(14px, 2vw, 18px);
+    transition: 0.3s ease;
+}
+
+.support-btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+#gallery .cards,
+.cards,
+.cards .card,
+.news-cards {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+}
+
+#gallery .card img,
+#gallery .card video {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    max-height: 120px;
+}
+
+/* =================== BUTTONS =================== */
+.button {
+    width: auto;
+    max-width: 90%;
+    text-align: center;
+    display: inline-block;
+    font-size: clamp(12px, 2vw, 18px);
+    padding: clamp(8px, 1.5vw, 16px);
+}
+
+/* =================== RESPONSIVE MOBILE =================== */
+@media (max-width: 480px) {
+    body, html {
+        font-size: 14px;
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .logo-wrap, .text-logo, #eliteHeader .brand-icon {
+        width: clamp(36px, 15vw, 80px);
+        height: clamp(36px, 15vw, 80px);
+    }
+
+    .support-btn, .button {
+        font-size: clamp(10px, 3vw, 16px);
+        padding: clamp(6px, 2vw, 12px);
+    }
+
+    #gallery .card img,
+    #gallery .card video {
+        max-height: 100px;
+    }
+}
+</style>
+
+<style>
+  /* ===== WORLD-CLASS BRAND LOGO ===== */
+.brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+/* LOGO CONTAINER */
+.logo-wrap{
+    position:relative;
+    width:48px;
+    height:48px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* LOGO IMAGE */
+.logo-core{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:contain;
+    background:#0b0f14;
+    border:3px solid orange;
+    z-index:3;
+    box-shadow:
+        0 0 12px rgba(255,165,0,0.6),
+        0 0 25px rgba(255,165,0,0.4);
+    animation:logoFloat 4s ease-in-out infinite;
+}
+
+/* GLOW AURA */
+.logo-aura{
+    position:absolute;
+    inset:-6px;
+    border-radius:50%;
+    border:2px solid rgba(255,165,0,0.7);
+    box-shadow:
+        0 0 18px rgba(255,165,0,0.8),
+        0 0 40px rgba(255,165,0,0.6);
+    animation:auraPulse 2.8s infinite ease-in-out;
+}
+
+.logo-aura.delay{
+    inset:-11px;
+    opacity:0.4;
+    animation-delay:1.4s;
+}
+
+/* SITE NAME */
+.site-name{
+    font-size:19px;
+    font-weight:700;
+    letter-spacing:0.6px;
+    color:#ffffff;
+    position:relative;
+}
+
+/* SUBTLE SHINE ON TEXT */
+.site-name::after{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,165,0,0.6),
+        transparent
+    );
+    animation:textShine 6s infinite;
+}
+
+/* ANIMATIONS */
+@keyframes auraPulse{
+    0%{transform:scale(1);opacity:0.6;}
+    50%{transform:scale(1.12);opacity:1;}
+    100%{transform:scale(1);opacity:0.6;}
+}
+
+@keyframes logoFloat{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-4px);}
+}
+
+@keyframes textShine{
+    0%{left:-120%;}
+    40%{left:120%;}
+    100%{left:120%;}
+}
+
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* PURE CODE LOGO */
+.text-logo{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    font-size:14px;
+    letter-spacing:1px;
+    color:#0b0f14;
+    background:orange;
+    border:3px solid orange;
+    box-shadow:0 0 18px rgba(255,165,0,0.6);
+    animation:logoGlow 2.2s infinite ease-in-out;
+}
+
+/* LOGO ANIMATION */
+@keyframes logoGlow{
+    0%{ box-shadow:0 0 8px rgba(255,165,0,0.4); }
+    50%{ box-shadow:0 0 20px rgba(255,165,0,0.9); }
+    100%{ box-shadow:0 0 8px rgba(255,165,0,0.4); }
+}
+
+/* SITE NAME */
+.site-name{
+    font-size:18px;
+    font-weight:bold;
+    color:white;
+    white-space:nowrap;
+}
+
+/* ===================== SCOPED PREMIUM HEADER ===================== */
+#eliteHeader{
+  --aura: 0,255,255;
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:9999;
+  pointer-events:none;
+}
+
+/* BRAND CONTAINER */
+#eliteHeader .brand{
+  pointer-events:auto;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  width:max-content;
+  padding:16px 24px;
+  border-radius:26px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter: blur(22px);
+  border:1px solid rgba(255,255,255,.15);
+  box-shadow:0 0 30px rgba(var(--aura),.9), inset 0 0 12px rgba(255,255,255,.4);
+  transform-style:preserve-3d;
+  animation:eliteEnter 2s cubic-bezier(.2,.8,.2,1) forwards;
+  transition:all 0.45s ease;
+}
+
+/* AURA */
+#eliteHeader .brand::before{
+  content:"";
+  position:absolute;
+  inset:-6px;
+  border-radius:30px;
+  background: radial-gradient(circle at var(--x,50%) var(--y,50%), rgba(var(--aura),.45), transparent 70%);
+  opacity:0;
+  transition:opacity .35s ease;
+  pointer-events:none;
+}
+
+/* LOGO ICON */
+#eliteHeader .brand-icon{
+  position:relative;
+  width:56px;
+  height:56px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background: radial-gradient(circle at top left, rgba(0,255,255,.8), rgba(255,255,255,.9));
+  box-shadow:0 0 40px rgba(var(--aura),.85), inset 0 0 16px rgba(255,255,255,.6);
+  transition:transform 0.5s ease;
+}
+
+/* LOGO IMAGE */
+#eliteHeader .brand-icon img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+}
+
+/* GLOW RING */
+#eliteHeader .brand-icon .glow-ring{
+  position:absolute;
+  inset:-8px;
+  border-radius:50%;
+  border:2px solid rgba(0,255,255,.6);
+  box-shadow:0 0 20px rgba(0,255,255,.7),0 0 60px rgba(0,255,255,.3);
+  animation:spinRing 6s linear infinite;
+  pointer-events:none;
+}
+
+/* TEXT */
+#eliteHeader .brand-text{
+  color:#fff;
+  line-height:1.05;
+  font-family:"Times New Roman", serif;
+  text-shadow:0 0 4px rgba(0,255,255,.4),0 0 8px rgba(0,255,255,.2);
+}
+
+#eliteHeader .brand-text .main{
+  font-size:21px;
+  font-weight:800;
+  letter-spacing:1px;
+  background: linear-gradient(90deg, #0ff, #0ff 40%, #fff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* for Firefox */
+  text-decoration: none;  /* remove underline/yellow */
+  animation:textGlow 3s ease-in-out infinite alternate;
+}
+
+#eliteHeader .brand-text .sub{
+  font-size:36px;
+  opacity: 85;;
+  color:#0ff;
+}
+
+/* HOVER */
+#eliteHeader .brand:hover{
+  transform:translateY(-4px) rotateX(4deg) rotateY(4deg) scale(1.07);
+  box-shadow:0 0 60px rgba(var(--aura),1),0 0 120px rgba(var(--aura),.5);
+}
+
+#eliteHeader .brand:hover::before{
+  opacity:1;
+}
+
+#eliteHeader .brand:hover .brand-icon{
+  transform:rotate(20deg) scale(1.1);
+}
+
+/* SCROLL SHRINK */
+#eliteHeader.compact .brand{
+  padding:10px 16px;
+  border-radius:18px;
+}
+
+#eliteHeader.compact .brand-icon{
+  width:40px;
+  height:40px;
+}
+
+#eliteHeader.compact .main{font-size:16px;}
+#eliteHeader.compact .sub{font-size:9px;}
+
+/* ANIMATIONS */
+@keyframes eliteEnter{
+  from{opacity:0; transform:translateX(-80px) scale(.9);}
+  to{opacity:1; transform:translateX(0) scale(1);}
+}
+
+@keyframes spinRing{
+  0%{transform:rotate(0deg);}
+  100%{transform:rotate(360deg);}
+}
+
+@keyframes glow{
+    0%{box-shadow:0 0 5px orange}
+    50%{box-shadow:0 0 25px orange}
+    100%{box-shadow:0 0 5px orange}
+}
+</style>
+
+<script>
+const brand = document.getElementById("brand");
+
+brand.addEventListener("mousemove", e=>{
+  const r = brand.getBoundingClientRect();
+  brand.style.setProperty("--x", ((e.clientX-r.left)/r.width)*100+"%");
+  brand.style.setProperty("--y", ((e.clientY-r.top)/r.height)*100+"%");
+});
+
+// ONLY handles this elite header — your other scroll/menu scripts stay untouched
+window.addEventListener("scroll",()=>{
+  document.getElementById("eliteHeader").classList.toggle("compact", scrollY>90);
+});
+
+brand.onclick = ()=> location.href="index.html";
+</script>
+
+<style>
+
+  /* ===== PREMIUM CEO SECTION ===== */
+#ceo-founder {
+  background: #0b0f14;
+  padding: 100px 40px;
+  color: white;
+}
+
+.ceo-container {
+  max-width: 1000px;
+  margin: auto;
+  text-align: justify;
+  line-height: 1.9;
+  font-size: 18px;
+}
+
+.ceo-image {
+  display: block;
+  margin: 0 auto 30px auto;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid orange;
+  box-shadow: 0 0 25px rgba(255,165,0,0.6);
+}
+
+.ceo-quote {
+  background: rgba(255,165,0,0.1);
+  border-left: 5px solid orange;
+  padding: 20px;
+  margin: 30px 0;
+  font-style: italic;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.support-btn {
+  display: block;
+  width: 280px;
+  margin: 40px auto 0 auto;
+  padding: 16px;
+  background: orange;
+  color: black;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.support-btn:hover {
+  background: white;
+  transform: scale(1.05);
+}
+  /* Make the gallery smaller and more compact */
+#gallery .cards {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
+
+#gallery .card {
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: white;
+  background: #141a22;
+  cursor: default;
+  transition: transform 0.3s ease;
+}
+
+#gallery .card:hover {
+  transform: translateY(-5px);
+  background: #1d2631;
+}
+
+#gallery .card img,
+#gallery .card video {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  max-height: 120px;  /* limits height for compactness */
+}
+
+#gallery p {
+  margin-top: 8px;
+  font-size: 13px;
+  text-align: left;
+  color: orange;
+}
+
+/* HERO BACKGROUND IMAGE SLIDER */
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+/* MAKE MAIN SECTIONS TEXT WHITE */
+#about,
+#programs,
+#news,
+#contact,
+#Get_Involved-Support_HOPE_Worldwide,
+footer {
+  color: #ffffff !important;
+}
+
+/* Section titles stay orange */
+/* Section titles stay orange */
+.section-title {
+  color: orange !important;
+}
+
+/* Program cards text */
+.card {
+  color: white !important;
+}
+
+/* News cards text */
+.news-card {
+  color: white !important;
+}
+
+/* Contact section links */
+#contact a {
+  color: orange !important;
+}
+
+/* Footer text */
+footer {
+  color: white !important;
+}
+
+/* Get Involved - Support HOPE Worldwide section text */
+#donate {
+  color: white !important;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  animation: heroSlider 36s infinite;
+  z-index: 0;
+  opacity: 0.35; /* keeps text readable */
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* dark overlay */
+  z-index: 1;
+}
+.hero > * {
+ background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  z-index: 2;
+}
+section:not(.hero) {
+  background: #0b0f14;
+}
+/* HERO TEXT COLOR FIX (ONLY HOME SECTION) */
+.hero h2 {
+  color: orange !important;
+  font-weight: 900 !important;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+/* Keep the HOPE word orange too */
+.hero h2 span {
+  color: orange !important;
+  font-weight: 900 !important;
+}
+
+/* All other hero text = white and normal weight */
+.hero p,
+.hero label,
+.hero select,
+.hero input {
+  color: #ffffff !important;
+  font-weight: normal !important;
+}
+
+/* Buttons text white but not bold */
+.hero button {
+  color: #ffffff !important;
+  font-weight: normal !important;
+}
+
+/* Login box title still orange */
+.login-box h2 {
+  color: orange !important;
+  font-weight: bold;
+}
+
+/* 6 IMAGE SLIDES */
+@keyframes heroSlider {
+  0%   { background-image: url('https://postimg.cc/yDvwXJ1Phttps://i.postimg.cc/FK4Nvcw2/home1-jpg.jpg'); }
+  16%  { background-image: url('https://i.postimg.cc/Jn0gCz4r/home3-jpg.jpg'); }
+  32%  { background-image: url('https://i.postimg.cc/DfLVvmPZ/20240610-184438.jpg'); }
+  48%  { background-image: url('https://i.postimg.cc/pTK0H5bG/20240616-162912.jpg'); }
+  64%  { background-image: url('https://i.postimg.cc/8c0fXwXW/20240820-172631.jpg'); }
+  80%  { background-image: url('https://i.postimg.cc/QMzt3VkP/20240923-090015.jpg'); }
+  100% { background-image: url('https://i.postimg.cc/wjTTRDwf/20240923-124010.jpg'); }
+}
+
+  /* SCROLLING NEWS BAR */
+  #newsTicker {
+    background: black;
+    color: orange;
+    font-weight: bold;
+    overflow: hidden;
+    white-space: nowrap;
+    border-bottom: 3px solid orange;
+    user-select: none;
+  }
+  #newsTicker span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scrollLeft 20s linear infinite;
+  }
+  @keyframes scrollLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+  }
+
+  /* HEADER */
+  header {
+    background: #000;
+    padding: 20px 30px;
+    position: sticky;
+    top: 33px; /* below ticker */
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid orange;
+  }
+  header h1 {
+    color: orange;
+    font-size: 28px;
+    user-select: none;
+  }
+
+  /* NAVIGATION */
+  nav {
+    display: flex;
+    gap: 28px;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    user-select: none;
+  }
+  nav a:hover,
+  nav a:focus {
+    background: orange;
+    color: #000;
+    outline: none;
+  }
+
+  /* HAMBURGER MENU (4 LINES) */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 32px;
+    height: 26px;
+    cursor: pointer;
+  }
+  .hamburger div {
+    background: white;
+    height: 3.8px;
+    border-radius: 2px;
+  }
+  .hamburger div:nth-child(1) { width: 100%; }
+  .hamburger div:nth-child(2) { width: 85%; }
+  .hamburger div:nth-child(3) { width: 70%; }
+  .hamburger div:nth-child(4) { width: 55%; }
+
+  @media (max-width: 800px) {
+    nav {
+      display: none;
+      flex-direction: column;
+      background: #111;
+      position: absolute;
+      top: 64px;
+      right: 0;
+      width: 230px;
+      padding: 20px;
+      border-radius: 0 0 0 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.8);
+    }
+    nav.active {
+      display: flex;
+    }
+    nav a {
+      padding: 10px 8px;
+      font-size: 16px;
+    }
+    .hamburger {
+      display: flex;
+    }
+  }
+
+  /* HERO SECTION */
+  .hero {
+    min-height: 90vh;
+    padding: 100px 60px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  }
+  .hero-text {
+    max-width: 650px;
+    animation: fadeLeft 1.2s ease forwards;
+  }
+  .hero-text h2 {
+    font-size: 56px;
+    margin-bottom: 20px;
+  }
+  .hero-text span {
+    color: orange;
+  }
+  .hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+  .hero-buttons button {
+    padding: 14px 32px;
+    margin-right: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    transition: all 0.3s ease;
+  }
+  .hero-buttons button:hover {
+    background: white;
+    color: black;
+  }
+
+  /* LOGIN BOX */
+  .login-box {
+    width: 430px;
+    background: rgba(0,0,0,0.85);
+    padding: 35px;
+    border-radius: 18px;
+    animation: fadeUp 1.3s ease forwards;
+    margin-top: 20px;
+  }
+  .login-box h2 {
+    text-align: center;
+    color: orange;
+    margin-bottom: 20px;
+  }
+  .login-box label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  .login-box select,
+  .login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 8px;
+    background: #141a22;
+    border: 1px solid #333;
+    color: white;
+    font-size: 16px;
+  }
+  .login-box button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    animation: glow 3s infinite;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+  }
+  .login-box button:hover {
+    background: orange;
+    color: #000;
+  }
+
+  /* SECTIONS */
+  section {
+    padding: 90px 60px;
+    animation: fadeUp 1.2s ease forwards;
+  }
+  .section-title {
+    text-align: center;
+    font-size: 42px;
+    color: orange;
+    margin-bottom: 40px;
+    user-select: none;
+  }
+
+  /* CARDS */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+  }
+  .card {
+    background: #141a22;
+    padding: 35px;
+    border-radius: 16px;
+    transition: transform 0.4s ease, background-color 0.4s ease;
+    cursor: default;
+  }
+  .card:hover {
+    transform: translateY(-10px);
+    background: #1d2631;
+  }
+
+  /* NEWS CARD */
+  .news-card {
+    background: #141a22;
+    padding: 30px;
+    border-radius: 14px;
+  }
+  .news-card h3 {
+    color: orange;
+    margin-bottom: 10px;
+  }
+  .news-card img,
+  .news-card video {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+  }
+
+  /* CONTACT FORM */
+  form input,
+  form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    background: #141a22;
+    border: 1px solid #333;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+  }
+  form button {
+    padding: 14px 30px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+  }
+  form button:hover {
+    background: orange;
+    color: black;
+  }
+
+  /* THANK YOU MESSAGE */
+  #thankYouMsg {
+    display: none;
+    color: orange;
+    background: #111;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 20px auto;
+    font-weight: bold;
+    max-width: 650px;
+  }
+
+  /* FOOTER */
+  footer {
+    background: black;
+    padding: 50px 20px;
+    text-align: center;
+    font-size: 15px;
+    user-select: none;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  @keyframes fadeLeft {
+    from {opacity: 0; transform: translateX(-40px);}
+    to {opacity: 1; transform: translateX(0);}
+  }
+  @keyframes glow {
+    0%, 100% { box-shadow: 0 0 5px orange; }
+    50% { box-shadow: 0 0 25px orange; }
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 900px) {
+    .hero {
+      flex-direction: column;
+      padding: 60px 30px;
+    }
+    .login-box {
+      width: 100%;
+      margin-top: 40px;
+    }
+    section {
+      padding: 60px 30px;
+    }
+    .section-title {
+      font-size: 32px;
+    }
+    .cards {
+      grid-template-columns: 1fr !important;
+      gap: 20px;
+    }
+  }
+  @media (max-width: 600px) {
+    body {
+      font-size: 16px;
+    }
+    header h1 {
+      font-size: 22px;
+    }
+    nav a {
+      font-size: 14px;
+    }
+    .hero-text h2 {
+      font-size: 36px;
+      text-align: center;
+    }
+    .hero-text p {
+      font-size: 16px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .hero-buttons button {
+      width: 100%;
+      margin-bottom: 12px;
+      padding: 16px 0;
+      font-size: 18px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Scrolling News Ticker -->
+<div id="newsTicker" aria-label="Latest news ticker" role="region" aria-live="polite" aria-atomic="true">
+  <span id="newsTickerContent">Loading latest news...</span>
+</div>
+
+<header>
+<div class="brand">
+    <div class="logo-wrap">
+        <img src="https://i.postimg.cc/rs9NyzCW/Whats-App-Image-2026-02-08-at-2-59-28-AM.jpg"
+             alt="RHF Logo"
+             class="logo-core">
+        <span class="logo-aura"></span>
+        <span class="logo-aura delay"></span>
+    </div>
+    <div class="site-name">
+        <span class="main-name">Restoring HOPE</span>
+        <span class="sub-name">Foundation</span>
+    </div>
+</div>
+
+<style>
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-wrap {
+    position: relative;
+    width: 80px;
+    height: 80px;
+}
+
+.logo-core {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-aura {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120%;
+    height: 120%;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 140, 0, 0.3);
+    animation: pulse 2s infinite;
+}
+
+.logo-aura.delay {
+    animation-delay: 1s;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.3; }
+    50% { transform: translate(-50%, -50%) scale(1.3); opacity: 0.6; }
+}
+
+.site-name {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-name {
+    font-size: 30px;  /* main site name size */
+    font-weight: bold;
+    color: #ff8c00;  /* orange glow color */
+    text-shadow: 0 0 20px #ff8c00, 0 0 20px #ff8c00;
+}
+
+.sub-name {
+    font-size: 30px;  /* sub site name size */
+    color: #fff;
+    margin-top: -6px;  /* move closer to main name */
+    letter-spacing: 8px;
+}
+</style>
+</div>
+<nav id="nav-menu">
+  <a href="#home">Home</a>
+  <a href="#about-us">About</a>
+  <a href="#programs">Programs</a>
+  <a href="#news">News</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#donate">Donate</a>
+  <a href="#contact">Contact</a>
+</nav>
+<div class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" role="button" tabindex="0">
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h2>Restoring <span>HOPE</span><br>Transforming Lives</h2>
+    <p>
+      A humanitarian, educational, and community-based foundation committed
+      to orphan care, education, healthcare, vocational skills,
+      and sustainable development across Liberia.
+    </p>
+    <div class="hero-buttons">
+      <button onclick="location.href='#programs'">Our Programs</button>
+      <button onclick="location.href='#donate'">Donate Now</button>
+    </div>
+  </div>
+
+  <div class="login-box" aria-label="Login form">
+    <h2>RHF Portal Login</h2>
+
+    <label for="role-select">Role</label>
+    <select id="role-select" required aria-required="true">
+      <option value="" disabled selected>-- Select Role --</option>
+      <option value="Super Admin">Super Admin</option>
+      <option value="School Admin">School Admin</option>
+      <option value="News Manager">News Manager</option>
+      <option value="Teacher">Teacher</option>
+      <option value="Students">Students</option>
+      <option value="Orphanage Caregiver">Orphanage Caregiver</option>
+      <option value="Health Worker">Health Worker</option>
+      <option value="Vocational Trainer">Vocational Trainer</option>
+      <option value="Parent">Parent</option>
+      <option value="Donor">Donor</option>
+      <option value="Sponsor">Sponsor</option>
+      <option value="Partner">Partner</option>
+      <option value="Volunteer">Volunteer</option>
+    </select>
+
+    <label for="username-input">Username</label>
+    <input type="text" id="username-input" placeholder="Enter username" required aria-required="true" />
+
+    <label for="password-input">Password</label>
+    <input type="password" id="password-input" placeholder="Enter password" required aria-required="true" />
+
+    <button onclick="login()">Login</button>
+  </div>
+</section>
+
+<section id="about-us">
+  <h2 class="section-title" style=" color: orange; text-align:center;">
+    About Us
+  </h2>
+
+  <div class="about-container">
+
+    <p>
+      The Restoring Hope Foundation is a humanitarian organization dedicated to restoring hope in Liberia’s rural and underprivileged communities. Established in 2023, we focus on education, healthcare, orphan care, vocational training, and community empowerment, aiming to uplift the lives of children, women, persons with disabilities, and disadvantaged youth.
+    </p>
+
+    <p>
+      We believe that every individual deserves access to opportunities that can transform their lives. Through community-based programs and sustainable initiatives, we work to provide vital support where it is needed most. While limited resources currently constrain our full reach, our vision remains steadfast: to create empowered, self-reliant communities across Liberia where hope is restored and futures are brightened.
+    </p>
+
+    <p>
+      We welcome partners, volunteers, and supporters to join us in this mission. Together, we can make a meaningful impact—one life and one community at a time.
+    </p>
+
+    <a href="https://wa.me/231888836911?text=Hello%20I%20would%20like%20to%20support%20the%20vision%20of%20Restoring%20HOPE%20Foundation."
+       target="_blank"
+       class="support-btn">
+       Support Our Mission
+    </a>
+  </div>
+
+</section>
+
+<style>
+  /* Container styling */
+  .about-container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+    transition: all 0.4s ease;
+    overflow: hidden;
+  }
+
+  /* Paragraph styling */
+  .about-container p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0;
+  }
+
+  /* Button styling */
+  .support-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: orange;
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+  }
+
+  .support-btn:hover {
+    background: #ff9500;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+  }
+
+  /* Glow effect on container hover */
+  .about-container:hover {
+    box-shadow: 0 0 30px rgba(255,165,0,0.6), 0 0 60px rgba(255,165,0,0.3);
+  }
+
+  /* Fade-in animation */
+  .about-container {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.8s forwards;
+  }
+
+  @keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+</style>
+
+<style>
+/* About Cards */
+.about-card {
+  flex: 1 1 300px;
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: all 0.4s ease;
+  min-height: 300px; /* ensures equal height */
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Glow effect on hover */
+.about-card:hover {
+  box-shadow: 0 0 25px rgba(0, 123, 255, 0.6), 0 0 50px rgba(0, 123, 255, 0.3);
+  transform: translateY(-5px);
+}
+
+/* Icon */
+.about-card .icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+  transition: transform 0.4s ease, color 0.4s ease;
+}
+
+.about-card:hover .icon {
+  transform: scale(1.2);
+  color: #007bff;
+}
+
+/* Paragraph */
+.about-card p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Animation on scroll */
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Apply animation with delay */
+.about-card:nth-child(1) { animation: fadeUp 0.6s forwards; animation-delay: 0.1s; }
+.about-card:nth-child(2) { animation: fadeUp 0.6s forwards; animation-delay: 0.3s; }
+.about-card:nth-child(3) { animation: fadeUp 0.6s forwards; animation-delay: 0.5s; }
+.about-card:nth-child(4) { animation: fadeUp 0.6s forwards; animation-delay: 0.7s; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-card {
+    flex: 1 1 90%;
+  }
+}
+</style>
+
+
+<section id="ceo-founder">
+
+  <h2 class="section-title" style="text-align:center; color: orange;">
+    Meet Our Founder
+  </h2>
+
+  <div class="ceo-container">
+
+    <img src="https://i.postimg.cc/MK6B6fJm/Mrs-Aminata-M-P-Passewe-png.png" alt="Mrs. Aminata M. P. Passewe" class="ceo-image">
+
+    <div class="ceo-quote">
+      “I promised God that if He lifted me from suffering, I would dedicate my life to children who suffer like I once did.”
+    </div>
+
+    <p><strong>Mrs. Aminata M. P. Passewe</strong> is the Founder and Chief Executive Officer of Restoring HOPE Foundation Orphanage Home. Her life story is a testimony of survival, faith, resilience, and divine purpose.</p>
+
+    <p>At only six years old, she lost both of her parents. Her father was a respected Chief Imam and community leader. After their passing, her life changed drastically. She experienced neglect, rejection, hunger, and emotional hardship under the care of her stepmother. Many nights she went to bed without food, protection, or love — pain no child should endure.</p>
+
+    <p>During the Liberian civil war in Mambo, Grand Cape Mount County, life became even more dangerous. Violence and displacement surrounded her. At that critical time, UNHCR rescued her as a refugee. It was during that rescue that she gave her life to Christ and made a solemn promise: that if God guided her life, she would serve vulnerable children.</p>
+
+    <p>By God’s grace, she pursued her education at the University of Liberia, earning a <strong>Bachelor of Science (BSc) in Chemistry</strong> and a <strong>Master’s degree in Education</strong>. Today, she serves as a Lecturer and Department Coordinator in the Chemistry Department at the University of Liberia, Fendell Campus.</p>
+
+    <p>On March 10, 2023, her promise became reality through the establishment of <strong>Restoring HOPE Foundation</strong>. The Foundation operates a free orphanage home and school serving both resident orphans and less fortunate children from surrounding communities. No child pays tuition. No registration fees are charged. Even with limited resources, uniforms, meals, and learning materials are provided.</p>
+
+    <p>In pursuit of a permanent future, she personally secured <strong>two and a half (2½) acres of land</strong> in Kollieman Town, Bentol City, Rural Montserrado County. However, the children currently learn in a temporary zinc structure. A permanent school and orphanage building is urgently needed.</p>
+
+    <p>Mrs. Passewe’s work is not driven by recognition or personal gain. It is the fulfillment of a sacred promise made during the darkest season of her life. She sees her childhood in the eyes of every child she serves — and she is determined that no child under her care will suffer as she once did.</p>
+
+    <a href="https://wa.me/231886498886?text=Hello%20I%20would%20like%20to%20support%20the%20vision%20of%20Restoring%20HOPE%20Foundation."
+       target="_blank"
+       class="support-btn">
+       Support Her Vision
+    </a>
+
+  </div>
+
+</section>
+ <section id="programs">
+
+  <h2 class="section-title" style="color: orange; margin-bottom: 30px; text-align:center;">
+    Our Programs
+  </h2>
+
+  <div class="program-container">
+
+    <div class="program-box">
+      <p>
+        Restoring Hope Foundation aims to run several programs to help children, women, and disadvantaged communities. Unfortunately, due to lack of support, sponsorship, and community help, we are currently running only <strong>two programs</strong>.
+      </p>
+    </div>
+
+    <div class="program-box">
+      <p>
+        The two programs we are currently able to run focus on <strong>education</strong> and <strong>orphan care</strong>. Through these programs, we provide free schooling, meals, learning materials, and a safe environment for children in need.
+      </p>
+    </div>
+
+    <div class="program-box">
+      <p>
+        We hope to expand our programs to include <strong>healthcare, vocational training, and community empowerment</strong> as soon as we receive the support we need. Your help can make a big difference in reaching more children and communities.
+      </p>
+    </div>
+  <div class="cards" aria-label="Programs list">
+    <div class="card" tabindex="0" role="article" aria-label="Orphanage and Child Welfare Program">Orphanage & Child Welfare</div>
+    <div class="card" tabindex="0" role="article" aria-label="Primary and Secondary Education Program">Primary & Secondary Education</div>
+    <div class="card" tabindex="0" role="article" aria-label="Healthcare Services Program">Healthcare Services</div>
+    <div class="card" tabindex="0" role="article" aria-label="Vocational Training and Diplomas Program">Vocational Training & Diplomas</div>
+    <div class="card" tabindex="0" role="article" aria-label="Women and Youth Empowerment Program">Women & Youth Empowerment</div>
+    <div class="card" tabindex="0" role="article" aria-label="Community Development Program">Community Development</div>
+  </div>
+</section>
+
+<section id="gallery" style="padding: 60px 30px; background: #141a22; color: white;">
+  <h2 class="section-title" style="color: whitesmoke; text-align: center; margin-bottom: 20px;">Our Gallery & Challenges</h2>
+  
+  <p style="max-width: 800px; margin: 0 auto 40px auto; text-align: center; font-size: 18px; line-height: 1.5;">
+    These photos and videos show our children’s lives and programs. Despite their bright smiles, they face many hardships.
+    We need your support to provide permanent buildings, school supplies, healthcare, food, and more.
+  </p>
+  
+  <div class="cards" aria-label="Gallery of pictures and videos" style="display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 20px; max-width: 1100px; margin: auto;">
+  
+    <!-- 1 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children learning with limited books and desks" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/QMzt3VkP/20240923-090015.jpg" alt="Children learning in classroom with limited books" style="width: 100%; border-radius: 10px;"/>
+      <p style="margin-top: 10px;">
+        Children learning with limited books and desks — we need educational supplies.
+      </p>
+    </div>
+
+    <!-- 2 -->
+    <div class="card" tabindex="0" role="article" aria-label="Community outreach with minimal resources" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/FKbmHZST/FB-IMG-1717608729299.jpg" alt="Community outreach program" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Community outreach with minimal resources — help us expand our reach.
+      </p>
+    </div>
+
+    <!-- 3 -->
+    <div class="card" tabindex="0" role="article" aria-label="Healthcare support for children" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/SsYBzK0H/health-jpg.jpg" alt="Healthcare support" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Healthcare support is limited — urgent need for medicines and medical staff.
+      </p>
+    </div>
+
+    <!-- 4 -->
+    <div class="card" tabindex="0" role="article" aria-label="Vocational skills training with few tools" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/C1XVvQph/vocational-jpg.jpg" alt="Vocational training session" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Vocational training with limited tools — help us equip our trainees properly.
+      </p>
+    </div>
+
+    <!-- 5 -->
+    <div class="card" tabindex="0" role="article" aria-label="Child sponsorship event" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/3RvKHTB1/20240921-152735.jpg" alt="Child sponsorship event" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Child sponsorship events help, but many children remain unsponsored.
+      </p>
+    </div>
+
+    <!-- 6 -->
+    <div class="card" tabindex="0" role="article" aria-label="School materials distribution" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/253Wh1zK/download.jpg" alt="School materials distribution" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        School materials are scarce — many kids lack basic supplies like notebooks and pens.
+      </p>
+    </div>
+
+    <!-- 7 -->
+    <div class="card" tabindex="0" role="article" aria-label="Orphanage daily life video" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <video controls style="width:100%; border-radius:10px;" aria-label="Daily life video at orphanage">
+        <source src="https://youtu.be/fQxigxmy68E?feature=shared" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <p style="margin-top: 10px;">
+        Daily life at the orphanage — permanent housing urgently needed.
+      </p>
+    </div>
+
+    <!-- 8 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children playing with limited toys" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/nryhNL7R/FB-IMG-1717608778630.jpg" alt="Children playing with limited toys" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Children play with very few materials — help bring materials and normal childhood experiences.
+      </p>
+    </div>
+
+    <!-- 9 -->
+    <div class="card" tabindex="0" role="article" aria-label="Feeding program for children" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/xC7fbdsz/20240923-124012.jpg" alt="Feeding program" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Feeding programs are not enough — many children go hungry regularly.
+      </p>
+    </div>
+
+    <!-- 10 -->
+    <div class="card" tabindex="0" role="article" aria-label="Temporary classrooms made of zinc sheets" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/28NqHHwB/454759685-803467848642205-6540043940501645132-n.jpg" alt="Temporary zinc classrooms" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Temporary classrooms made of zinc — permanent school buildings needed.
+      </p>
+    </div>
+
+    <!-- 11 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children walking long distances to school" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/6Qnghp5q/junction-between-two-main-roads-in-liberia-to-monrovia-straight-or-E7JJ6G.jpg" alt="Children walking long distances" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Children walk long distances daily to reach school — transportation support needed.
+      </p>
+    </div>
+
+    <!-- 12 -->
+    <div class="card" tabindex="0" role="article" aria-label="Limited healthcare facilities in rural areas" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/2jcchZFn/images-(1).jpg" alt="Healthcare in rural areas" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Limited healthcare facilities — urgent need for clinics and medicines.
+      </p>
+    </div>
+
+    <!-- 13 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children studying under poor lighting" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/5y6mnsqp/Whats-App-Image-2026-02-08-at-1-32-20-AM.jpg" alt="Children studying under poor lighting" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Children study under poor lighting — help us provide better facilities.
+      </p>
+    </div>
+
+    <!-- 14 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children receiving secondhand clothes" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/bNnxrD6x/Whats-App-Image-2026-02-08-at-1-35-19-AM.jpg" alt="Children with secondhand clothes" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Many children wear secondhand clothes — new clothing donations needed.
+      </p>
+    </div>
+
+    <!-- 15 -->
+    <div class="card" tabindex="0" role="article" aria-label="Limited access to clean water" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/Jz2PvDh8/Whats-App-Image-2026-02-08-at-2-07-43-AM.jpg" alt="Limited access to clean water" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        We are in urgent need of solar power or a reliable electricity system to ensure our children can study, stay safe at night, and live in dignity.
+      </p>
+    </div>
+
+    <!-- 16 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children participating in sports with limited equipment" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/j59fdtPH/IMG-20240615-WA0005.jpg" alt="Children playing sports with limited equipment" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Children play sports with limited equipment — help us provide support materials.
+      </p>
+    </div>
+
+    <!-- 17 -->
+    <div class="card" tabindex="0" role="article" aria-label="Orphanage kitchen with limited supplies" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/25xNn7w5/Whats-App-Image-2026-02-08-at-1-57-20-AM.jpg" alt="Orphanage kitchen" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Kids with limited supplies — help us improve meal preparation.
+      </p>
+    </div>
+
+    <!-- 18 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children in prayer and spiritual gatherings" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/Vk17XQHX/20240923-114727.jpg" alt="Children praying and spiritual gatherings" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Spiritual support is vital — we need more mentors and counselors.
+      </p>
+    </div>
+
+    <!-- 19 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children celebrating community events" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/j2x5zjPY/20240921-150637.jpg" alt="Children celebrating community events" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        Community celebrations keep spirits high — help us organize more events.
+      </p>
+    </div>
+
+    <!-- 20 -->
+    <div class="card" tabindex="0" role="article" aria-label="Children in classroom with limited technology" style="background: #0b0f14; padding: 15px; border-radius: 12px;">
+      <img src="https://i.postimg.cc/Gpgq0Bhd/20240923-085939.jpg" alt="Children in classroom with limited technology" style="width: 100%; border-radius: 10px;" />
+      <p style="margin-top: 10px;">
+        No technology access in classrooms — help us bring computers and internet.
+      </p>
+    </div>
+    <!---->
+<div class="card" tabindex="0" role="article" aria-label="Children raising hands at the orphanage">
+  <img src="https://i.postimg.cc/4NrY0XTb/Whats-App-Image-2026-02-08-at-2-12-38-AM.jpg" alt="Children at Restoring HOPE Foundation raising their hands with hope" />
+  <p>
+    Our children stand together with hope and courage. Despite limited resources,
+    they remain joyful and eager to learn. We urgently need reliable electricity,
+    improved facilities, and permanent buildings to give them a brighter future.
+  </p>
+</div>
+
+  </div>
+</section>
+
+<section id="news">
+  <h2 class="section-title" style="text-align:center; color: orange; margin-bottom: 30px;">
+    Latest News & Updates
+  </h2>
+
+  <div id="liveNewsContainer" class="cards" aria-live="polite" aria-label="News updates container">
+
+    <!-- Madam Theola Bright News Card -->
+    <div class="news-card">
+      <!-- Picture similar to CEO section -->
+      <img src="https://i.postimg.cc/4nRckG9Z/image.png" alt="Madam Theola Bright" class="news-image">
+
+      <div class="news-content">
+        <p>
+          Today marks a historic and joyful moment for the children of <strong>Restoring HOPE Foundation Orphanage Home</strong>. For the very first time, they received a clean drinking water pump — a true answer to prayer. The excitement, the smiles, and the praise to Yah were overflowing as the children celebrated this life-changing gift.
+        </p>
+
+        <p>
+          We extend our deepest appreciation and heartfelt thanks to <strong>Madam Theola Bright</strong> for her kindness, compassion, and generosity. This is not her first time blessing us — she continues to shine as a beacon of love and support for the children. Your good heart has brought health, dignity, and hope to many young lives. Because of you, the children now have safe drinking water and a brighter tomorrow.
+        </p>
+
+        <p>
+          May your goodness return to you in countless blessings. We are forever grateful 🙏💧
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+/* Container for all news cards */
+.cards {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Individual news card matching site theme */
+.news-card {
+  flex: 1 1 400px;
+  background: rgba(20,26,34,0.9); /* matches login box style */
+  border-radius: 20px;
+  padding: 25px 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 350px;
+  transition: all 0.4s ease;
+  opacity: 0;
+  animation: fadeUp 0.8s forwards;
+  animation-delay: 0.2s;
+  color: #ffffff; /* text color consistent with site */
+}
+
+/* Image styling like CEO section */
+.news-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  transition: all 0.3s ease;
+}
+
+.news-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(255,165,0,0.5);
+}
+
+/* Content inside the news card */
+.news-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left; /* evenly aligned text */
+  width: 100%;
+}
+
+.news-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 15px 0;
+  color: #ffffff; /* ensure white text */
+}
+
+/* Glow and hover effect for the card */
+.news-card:hover {
+  box-shadow: 0 0 35px rgba(255,165,0,0.6), 0 0 60px rgba(255,165,0,0.3);
+  transform: translateY(-3px);
+}
+
+/* Fade-up animation */
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+
+<section id="donate">
+ <section id="donate-partner" style="background: rgba(20,26,34,0.95); padding: 30px 20px; border-radius: 20px; max-width: 500px; margin: 30px auto; box-shadow: 0 8px 20px rgba(0,0,0,0.5); color: #ffffff; font-family: 'Times New Roman', serif; text-align: center;">
+
+  <h2 style="color: orange; margin-bottom: 15px; font-size: 22px;">Support & Partner With Us</h2>
+
+  <p style="font-size: 16px; line-height: 1.5; margin-bottom: 20px;">
+    Your support brings hope to children, women, and communities across Liberia. Click below to donate or partner with us via WhatsApp.
+  </p>
+
+  <!-- Donate Button -->
+  <a href="https://wa.me/231888836911?text=Hello%20I%20would%20like%20to%20donate%20to%20Restoring%20HOPE%20Foundation" 
+     target="_blank"
+     style="display: block; background: red; color: white; font-weight: bold; padding: 10px 20px; margin: 8px auto; border-radius: 10px; text-decoration: none; font-size: 16px; width: 60%; box-shadow: 0 3px 10px rgba(0,0,0,0.4); transition: 0.3s;">
+    Donate via WhatsApp
+  </a>
+
+  <!-- Partner Button -->
+  <a href="https://wa.me/23188836911?text=Hello%20I%20would%20like%20to%20partner%20with%20Restoring%20HOPE%20Foundation" 
+     target="_blank"
+     style="display: block; background: orange; color: black; font-weight: bold; padding: 10px 20px; margin: 8px auto; border-radius: 10px; text-decoration: none; font-size: 16px; width: 60%; box-shadow: 0 3px 10px rgba(0,0,0,0.4); transition: 0.3s;">
+    Partner with Us via WhatsApp
+  </a>
+
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <div style="text-align: left; margin-bottom: 30px; font-size: 18px;">
+    <p>
+      <i class="fas fa-phone" style="color:orange; margin-right: 8px;"></i>
+      Phone: +231 771 684 968 - +231 886 498 886
+    </p>
+    <p>
+      <i class="fab fa-whatsapp" style="color:#25D366; margin-right: 8px;"></i>
+      WhatsApp: 
+      <a href="https://wa.me/231888836911" target="_blank" rel="noopener noreferrer" style="color:orange; text-decoration:none;">
+        Chat with us
+      </a>
+    </p>
+    <p>
+      <i class="fas fa-envelope" style="color:orange; margin-right: 8px;"></i>
+      Email: 
+      <a href="mailto:restoringhopefoundation2023@gmail.com" style="color:orange; text-decoration:none;">
+        restoringhopefoundation2023@gmail.com
+      </a>
+    </p>
+    <p>
+      <i class="fas fa-map-marker-alt" style="color:orange; margin-right: 8px;"></i>
+      Address: Kollieman Town, Bentol City, Rural Montserrado County, Liberia
+    </p>
+    <p>
+      <i class="fab fa-facebook" style="color:#1877F2; margin-right: 8px;"></i>
+      Facebook: 
+      <a href="https://www.facebook.com/share/1FLWVy1TLJ/" target="_blank" rel="noopener noreferrer" style="color:orange; text-decoration:none;">
+        Restoring HOPE Foundation
+      </a>
+    </p>
+  </div>
+<section id="contact">
+  <h2 class="section-title" style="color: orange; text-align:center;">Contact Us</h2>
+
+  <form id="contactForm" aria-label="Contact form" enctype="multipart/form-data">
+    <label for="nameInput">Name</label>
+    <input id="nameInput" type="text" placeholder="Your full name" required aria-required="true" />
+
+    <label for="emailInput">Email</label>
+    <input id="emailInput" type="email" placeholder="Your email address" required aria-required="true" />
+
+    <label for="messageInput">Message</label>
+    <textarea id="messageInput" placeholder="Your message" rows="6" required aria-required="true"></textarea>
+
+    <label for="photoInput">Upload Photo (optional)</label>
+    <input id="photoInput" type="file" accept="image/*" />
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div id="thankYouMsg" role="alert" aria-live="assertive" style="margin-top:15px;color:orange;"></div>
+</section>
+
+<footer>
+  &copy; 2026 Restoring HOPE Foundation | All rights reserved | Developed By Fomba S. Varfee
+</footer>
+
+<script>
+  // Hamburger toggle menu
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('nav-menu');
+
+  hamburger.addEventListener('click', () => {
+    const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+    hamburger.setAttribute('aria-expanded', !expanded);
+    navMenu.classList.toggle('active');
+  });
+  hamburger.addEventListener('keydown', (e) => {
+    if(e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      hamburger.click();
+    }
+  });
+
+  // Login function
+  function login() {
+    const role = document.getElementById('role-select').value.trim();
+    const username = document.getElementById('username-input').value.trim();
+    const password = document.getElementById('password-input').value.trim();
+
+    if (!role) {
+      alert('Please select a role.');
+      return;
+    }
+    if (!username) {
+      alert('Please enter your username.');
+      return;
+    }
+    if (!password) {
+      alert('Please enter your password.');
+      return;
+    }
+
+    // Placeholder: Replace with real authentication
+    alert(`Logged in as ${username} with role: ${role}`);
+
+    // Reset form
+    document.getElementById('role-select').value = '';
+    document.getElementById('username-input').value = '';
+    document.getElementById('password-input').value = '';
+  }
+
+  // Contact form submission with thank you message
+  const contactForm = document.getElementById('contactForm');
+  const thankYouMsg = document.getElementById('thankYouMsg');
+
+  contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // TODO: Add your mail sending logic (e.g. Formspree or backend API)
+
+    thankYouMsg.style.display = 'block';
+    thankYouMsg.textContent = "Thank you for contacting us! We will get back to you shortly.";
+    contactForm.reset();
+
+    setTimeout(() => {
+      thankYouMsg.style.display = 'none';
+      thankYouMsg.textContent = '';
+    }, 6000);
+  });
+
+  // News items array (used for ticker and news section)
+  const newsItems = [
+    "Historic Moment: Madam Theola Bright.",
+    "Appreciation to Youth Vision International.",
+    "3rd Anniversary Invitation"
+  ];
+
+  // Populate scrolling news ticker
+  const newsTickerContent = document.getElementById('newsTickerContent');
+  newsTickerContent.textContent = newsItems.join(" — ");
+
+  // Populate news cards on #news section
+function loadNews() {
+    const newsContainer = document.getElementById('liveNewsContainer');
+    newsContainer.innerHTML = '';
+    const detailedNews = [
+      {
+        title: "Historic Moment: Madam Theola Bright",
+        content: "Today marks a historic and joyful moment for the children of Restoring HOPE Foundation Orphanage Home. For the very first time, they received a clean drinking water pump — a true answer to prayer. We extend our deepest thanks to Madam Theola Bright for her kindness, compassion, and generosity. Your good heart has brought health, dignity, and hope to many young lives. May your goodness return to you in countless blessings. We are forever grateful 🙏💧",
+        img: "https://i.postimg.cc/yYKyRcLc/Whats-App-Image-2026-02-08-at-5-27-48-AM.jpg"
+      },
+      {
+        title: "Appreciation to Youth Vision International",
+        content: "We are deeply grateful to Youth Vision International for their continuous support. They have been a great blessing to us, always helping with MannaPack to ensure our children have nutritious meals. Their generosity and commitment make a real difference in the lives of our orphans.",
+        img: "https://i.postimg.cc/6QCQC2jp/Whats-App-Image-2026-02-08-at-5-28-21-AM-(1).jpg"
+      },
+      {
+        title: "3rd Anniversary Invitation",
+        content: ", on the 10th, Restoring HOPE Foundation will joyfully celebrate its 3rd Anniversary! We warmly invite all friends, supporters, partners, volunteers, and community members to join us in commemorating three years of love, hope, and service to orphans, children, women, and disadvantaged communities across Liberia. Come witness our achievements, celebrate our journey, and be part of the hope we continue to restore. Your presence will make this milestone even more special. Date: Next month, 10th | Location: Restoring HOPE Foundation Orphanage Home, Montserrado County | Time: 10:00 AM onwards. Let’s celebrate hope, love, and community together!Next month, on the 10th, Restoring HOPE Foundation will joyfully celebrate its 3rd Anniversary! We warmly invite all friends, supporters, partners, volunteers, and community members to join us in commemorating three years of love, hope, and service to orphans, children, women, and disadvantaged communities across Liberia. Come witness our achievements, celebrate our journey, and be part of the hope we continue to restore. Your presence will make this milestone even more special. Date: Next month, 10th | Location: Restoring HOPE Foundation Orphanage Home, Montserrado County | Time: 10:00 AM onwards. Let’s celebrate hope, love, and community together! 🙏.",
+        img: "https://i.postimg.cc/Y9ZG3KNm/qwertyuio.jpg"
+            }
+    ];
+
+    detailedNews.forEach(item => {
+      const card = document.createElement('div');
+      card.className = 'news-card';
+      card.tabIndex = 0;
+
+      const title = document.createElement('h3');
+      title.textContent = item.title;
+      card.appendChild(title);
+
+      const content = document.createElement('p');
+      content.textContent = item.content;
+      card.appendChild(content);
+
+      if (item.img) {
+        const img = document.createElement('img');
+        img.src = item.img;
+        img.alt = item.title;
+        card.appendChild(img);
+      }
+
+      newsContainer.appendChild(card);
+    });
+}
+
+loadNews();
+</script>
+
+
+</body>
+</html>
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous"
+  src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0">
+</script>
+
+</body>
+</html>
+<!-- At the very end of your <body> tag, before closing it -->
+<body>
+  <!-- Your entire page content -->
+
+  <!-- Floating WhatsApp Donate Button -->
+  <a href="https://wa.me/231888836911?text=I%20would%20like%20to%20donate%20to%20Restoring%20HOPE%20Foundation" 
+     target="_blank" 
+     id="whatsapp-float" 
+     aria-label="Donate via WhatsApp" 
+     rel="noopener"
+     style="position: fixed; bottom: 20px; right: 20px; background: #25D366; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 28px; color: white; text-decoration: none; z-index: 9999;">
+     <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+</body>
+<!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script type="text/javascript">
+  (function(){
+      emailjs.init("YOURtemplate_t0kf88q"); // Replace with your EmailJS User ID
+  })();
+</script>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById('nameInput').value.trim();
+    const email = document.getElementById('emailInput').value.trim();
+    const message = document.getElementById('messageInput').value.trim();
+    const fileInput = document.getElementById('photoInput');
+    const phoneNumber = "+231888836911"; // Replace with your WhatsApp number
+
+    const reader = new FileReader();
+
+    // Convert uploaded file to base64 for EmailJS
+    if(fileInput.files.length > 0) {
+        reader.readAsDataURL(fileInput.files[0]);
+        reader.onload = function() {
+            sendForm(reader.result);
+        };
+    } else {
+        // No photo uploaded, use placeholder
+        sendForm("https://via.placeholder.com/50");
+    }
+
+    function sendForm(photoBase64) {
+        // ===== WhatsApp =====
+        const waText = `New message from Contact Form:\nName: ${name}\nEmail: ${email}\nMessage: ${message}`;
+        window.open(`https://wa.me/${+231888836911}?text=${encodeURIComponent(waText)}`, "_blank");
+
+        // ===== EmailJS =====
+        emailjs.send("template_t0kf88qD", {
+            name: name,
+            email: email,
+            message: message,
+            photoURL: photoBase64,
+            time: new Date().toLocaleString()
+        })
+        .then(function(response) {
+            document.getElementById('thankYouMsg').textContent = "Message sent successfully!";
+        }, function(error) {
+            document.getElementById('thankYouMsg').textContent = "Failed to send message. Try again.";
+            console.error("EmailJS error:", error);
+        });
+
+        // Reset form
+        document.getElementById('contactForm').reset();
+    }
+});
+</script>
